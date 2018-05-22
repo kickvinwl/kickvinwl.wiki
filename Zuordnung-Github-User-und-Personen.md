@@ -12,4 +12,4 @@ tobire    - Tobias Reinke
 
 ???       - Marvin Wölk
 
-???       - Dominik Horstkamp
+DominikHor       - Dominik Horstkamp
