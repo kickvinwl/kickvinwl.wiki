@@ -4,15 +4,20 @@ Da aber beide auf unterschiedlichen Ports laufen, muss ein Proxy für das Backen
 
 Folgende Konfiguration ist für XAMPP notwendig:
 ### Datei "C:\xampp\apache\conf\extra\httpd-vhosts.conf"
+```
 NameVirtualHost einkommentieren und Port anpassen: NameVirtualHost *:8080
+```
 
 Folgende VirtualHost-Config verwenden:
+
+```
 <VirtualHost *:8080>
     ServerAdmin webmaster@dummy-host.example.com
     DocumentRoot "C:/xampp/htdocs/kickvinwl"
 	ProxyPass /backend http://localhost:9813
 	ProxyPassReverse /backend http://localhost:9813
 </VirtualHost>
+```
 
 ### Datei "C:\xampp\apache\conf\httpd.conf"
 LoadModule slotmem_shm_module modules/mod_slotmem_shm.so
