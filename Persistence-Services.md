@@ -1,6 +1,8 @@
-## User
-getByUserName, kein Ergebnis: **NoResultException**
+create, schon vorhanden: **EntityExistsException**
 
-getByUserId, kein Ergebnis: **NoResultException**
+get, kein Ergebnis: **NoResultException**
 
-create, kein Ergebnis: **EntityExistsException**
+update, keine Änderungen: **EntityNotFoundException**
+
+delete, nicht vorhanden: **EntityNotFoundException**
+
