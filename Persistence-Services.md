@@ -1,1 +1,1 @@
-**Get Operationen**, leere Liste: **NoResultException**
+**Get Operationen**, kein Ergebnis: **NoResultException**
