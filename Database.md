@@ -8,7 +8,9 @@ Damit hibernate angesprochen wird (und somit die DB Tabellen angelegt werden) m�
 
 1. Eine MySQL Datenbank-Instanz muss laufen.
 
-2. Ein PersistenceService muss aufgerufen werden. Ist in der Run-Methode nichts definiert, muss man folgendes ergänzen:
+2. Eine Datenbank mit dem Namen kickvinwl muss erstellt werden.
+
+3. Ein PersistenceService muss aufgerufen werden. Ist in der Run-Methode nichts definiert, muss man folgendes ergänzen:
 
 ```
 import javax.persistence.Persistence;
