@@ -4,7 +4,11 @@ do-rh-studizub2.doms.kvwl.de
 
 # DB-Tabellen erstellen
 
-Damit hibernate angesprochen wird (und somit die DB Tabellen angelegt werden) muss irgendein PersistenceService aufgerufen werden. Ist in der Run-Methode nichts definiert, muss man folgendes ergänzen:
+Damit hibernate angesprochen wird (und somit die DB Tabellen angelegt werden) müssen folgende Bedingungen erfüllt sein:
+
+1. Eine MySQL Datenbank-Instanz muss laufen.
+
+2.Ein PersistenceService muss aufgerufen werden. Ist in der Run-Methode nichts definiert, muss man folgendes ergänzen:
 
 ```
 import javax.persistence.Persistence;
