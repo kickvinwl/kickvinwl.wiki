@@ -18,3 +18,5 @@ EntityManagerFactory emf = Persistence.createEntityManagerFactory("kickvinwl");
 emf.createEntityManager();
 
 ```
+
+Dann wird die persistence.xml gelesen, wo ein "create" definiert ist für das Schema.
