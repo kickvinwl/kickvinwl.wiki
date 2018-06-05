@@ -8,7 +8,7 @@ Antwort:
 {  
    "season": "2017/18",
    "gameday": 27,
-   "matches":[  
+   "matches": [  
       {  
          "id": 1234,
          "date": 1527944400,
