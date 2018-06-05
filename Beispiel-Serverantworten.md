@@ -12,14 +12,14 @@ Antwort:
       {  
          "id": 1234,
          "date": 1527944400,
-         "homeTeam":{  
+         "homeTeam": {  
             "id": 123,
             "name": "Eintracht Frankfurt",
             "logo": "hier eine url",
             "tipScore": 2,
             "realScore": 3
          },
-         "awayTeam":{  
+         "awayTeam": {  
             "id": 321,
             "name": "Borussia Dortmund",
             "logo": "hier eine url",
@@ -30,14 +30,14 @@ Antwort:
       {  
          "id": 4321,
          "date": 1528023600,
-         "homeTeam":{  
+         "homeTeam": {  
             "id": 456,
             "name": "1. FC Kaiserslautern",
             "logo": "hier eine url",
             "tipScore": 0,
             "realScore": null
          },
-         "awayTeam":{  
+         "awayTeam": {  
             "id": 789,
             "name": "Bayern München",
             "logo": "hier eine url",
