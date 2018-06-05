@@ -25,7 +25,8 @@ Antwort:
             "logo": "hier eine url",
             "tipScore": 1,
             "realScore": 1
-         }
+         },
+         "points": 2
       },
       {  
          "id": 4321,
@@ -43,7 +44,8 @@ Antwort:
             "logo": "hier eine url",
             "tipScore": 2,
             "realScore": null
-         }
+         },
+         "points": null
       }
    ]
 }
