@@ -1,4 +1,4 @@
-Hier werden einige Serverantworten beispielhaft aufgelistet.
+Hier werden einige Serveranfragen und -antworten beispielhaft aufgelistet.
 
 ### Spieltag der aktuellen Saison anzeigen
 Request-URL: `/gameday/27`
@@ -48,5 +48,29 @@ Antwort:
          "points": null
       }
    ]
+}
+```
+
+### Tipps für Spieltag abgeben
+Request-URL: `/betting/put`
+
+Request-Body:
+```
+{
+  'sessionKey': '099cebb0-6a83-4ff9-807b-b50c5f6d3752',
+  'gameday': 27,
+  'season': '2017/18',
+  'matches': [
+    {
+      'matchId': 1234,
+      'homeTip': 2,
+      'awayTip': 1
+    },
+    {
+      'matchId': 4321,
+      'homeTip': 3,
+      'awayTip': 0
+    }
+  ]
 }
 ```
