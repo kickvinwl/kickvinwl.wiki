@@ -4,7 +4,14 @@ localhost:/9813/user/get/<username>
 
 # Group-Resource
 
-## create
+## createGroup
 
-(Reihenfolge beachten)
-Parameter: token groupName groupPassword
+Parameter (Reihenfolge beachten): 
+
+**token groupName groupPassword**
+
+## leaveGroup
+
+Parameter (Reihenfolge beachten): 
+
+**token groupName**
