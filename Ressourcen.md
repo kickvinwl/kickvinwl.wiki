@@ -6,9 +6,9 @@ localhost:/9813/user/get/<username>
 
 ## createGroup
 
-Parameter (Reihenfolge beachten): 
+Parameter (POST): 
 
-**token groupName groupPassword**
+**token name pw**
 
 ## leaveGroup
 
