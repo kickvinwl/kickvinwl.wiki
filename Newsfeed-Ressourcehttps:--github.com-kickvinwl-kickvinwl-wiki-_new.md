@@ -1,4 +1,4 @@
-# News-Nachricht anlegen - GET
+# Gültige News holen - GET
 
 ## Aufruf-URL:
 `/news/get?token=<token>`
