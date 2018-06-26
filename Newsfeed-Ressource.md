@@ -1,0 +1,58 @@
+# News-Nachricht anlegen - GET
+
+## Aufruf-URL:
+`/news/get?token=<token>`
+## Antwort:
+
+```json
+[
+	{
+		"id": 79,
+		"messageTitle": "TITLE 1",
+		"messageText": "YOLO"
+	}
+]
+```
+
+# News-Nachricht anlegen - POST:
+
+## Aufruf-URL:
+`/news/create`
+
+##Request-Body:
+
+```json
+{
+	"token": "kappadmin",
+	"messageText": "This is a message1",
+	"messageTitle": "This is a Title Number 2",
+	"startDate": "2018-06-24 11:00:00",
+	"endDate": "2018-07-02 12:00:0"
+}
+```
+
+## Antwort: Response Codes
+
+- 401 (Token abgelaufen, Token nicht vorhanden oder User kein Admin)
+- 400 (Fehler in Übergabedatei oder Date-Format)
+
+
+# News-Nachricht löschen - POST:
+
+## Aufruf-URL:
+`/news/delete/<id>`
+
+## Request-Body:
+
+```json
+{
+	"token": "kappadmin",
+}
+```
+
+## Antwort: Response Codes
+
+- 401 (Token abgelaufen, Token nicht vorhanden oder User kein Admin)
+- 400 (Fehler in Übergabedatei oder Date-Format)
+- 404 (Nachricht mit Id nicht vorhanden)
+
