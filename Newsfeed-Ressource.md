@@ -31,7 +31,9 @@
 }
 ```
 
-## Antwort: Response Codes
+## Antwort: Response Codes-
+
+- 200 (User wurde angelegt)
 
 - 401 (Token abgelaufen, Token nicht vorhanden oder User kein Admin)
 - 400 (Fehler in Übergabedatei oder Date-Format)
@@ -51,6 +53,8 @@
 ```
 
 ## Antwort: Response Codes
+
+- 200 (User wurde erfolgreich gelöscht)
 
 - 401 (Token abgelaufen, Token nicht vorhanden oder User kein Admin)
 - 400 (Fehler in Übergabedatei oder Date-Format)
