@@ -2,7 +2,7 @@
 
 ## Aufruf-URL:
 `/news/get?token=<token>`
-## Antwort:
+## Antwort - Body:
 
 ```json
 [
@@ -13,6 +13,11 @@
 	}
 ]
 ```
+## Antwort: Response Codes
+
+200 (Erfolgreich)
+
+401 (Token nicht vorhanden)
 
 # News-Nachricht anlegen - POST:
 
@@ -31,7 +36,7 @@
 }
 ```
 
-## Antwort: Response Codes-
+## Antwort: Response Codes
 
 - 200 (User wurde angelegt)
 
