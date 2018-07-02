@@ -8,7 +8,7 @@ SergejDK   - Sergej Dick
 
 tobire     - Tobias Reinke
 
-???        - Christian Kok
+chrikodo   - Christian Kok
 
 Mankianer  - Marvin Wölk
 
