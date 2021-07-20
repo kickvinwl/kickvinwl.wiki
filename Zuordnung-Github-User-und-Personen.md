@@ -10,6 +10,6 @@ tobire     - Tobias Reinke
 
 chrikodo   - Christian Kok
 
-Mankianer  - Marvin Wölk
+Ma̠n̠̠kia͇ne̳̳r - Marvin Wölk
 
 DominikHor - Dominik Horstkamp
